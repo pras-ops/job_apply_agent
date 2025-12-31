@@ -1,0 +1,34 @@
+
+    John Doe
+    Software Engineer
+    
+    Email: john.doe@example.com
+    Phone: +1-234-567-8900
+    
+    SUMMARY
+    Experienced software engineer with 5 years of experience in web development.
+    Specialized in React, JavaScript, TypeScript, and Node.js.
+    
+    SKILLS
+    - React
+    - JavaScript
+    - TypeScript
+    - Node.js
+    - Python
+    - AWS
+    - Docker
+    
+    EXPERIENCE
+    Senior Frontend Developer | Tech Corp | 2020 - Present
+    - Developed and maintained React applications
+    - Led team of 3 developers
+    - Implemented CI/CD pipelines
+    
+    Software Engineer | Startup Inc | 2018 - 2020
+    - Built web applications using JavaScript
+    - Collaborated with cross-functional teams
+    
+    EDUCATION
+    Bachelor of Science in Computer Science
+    University of Technology | 2014 - 2018
+    

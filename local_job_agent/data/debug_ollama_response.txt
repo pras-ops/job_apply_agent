@@ -1,0 +1,21 @@
+Here are 12 Google-style search queries to find direct company career pages:
+
+```
+{
+  "queries": [
+    "(site:.com OR site:.io OR site:.in) AND (inurl:careers OR inurl:jobs) AND 'Join our team'",
+    "(site:.com OR site:.io OR site:.in) AND (inurl:careers OR inurl:jobs) AND 'Apply now'",
+    "(site:.com OR site:.io OR site:.in) AND (inurl:careers OR inurl:jobs) AND 'We're hiring'",
+    "Frontend Developer (site:.com OR site:.io OR site:.in) -site:linkedin.com -site:indeed.com -site:glassdoor.com",
+    "Software Engineer (site:.com OR site:.io OR site:.in) -site:monster.com -site:naukri.com -site:shine.com",
+    "(site:.com OR site:.io OR site:.in) AND (inurl:careers OR inurl:jobs) AND 'Join our team' Bangalore",
+    "(site:.com OR site:.io OR site:.in) AND (inurl:careers OR inurl:jobs) AND 'Apply now' Hyderabad",
+    "(site:.com OR site:.io OR site:.in) AND (inurl:careers OR inurl:jobs) AND 'We're hiring' Chennai",
+    "Remote Frontend Developer (site:.com OR site:.io OR site:.in) -site:linkedin.com -site:indeed.com -site:glassdoor.com",
+    "Software Engineer Remote (site:.com OR site:.io OR site:.in) -site:monster.com -site:naukri.com -site:shine.com",
+    "(site:.com OR site:.io OR site:.in) AND (inurl:careers OR inurl:jobs) AND 'Join our team' (inurl:remote OR work from home)"
+  ]
+}
+```
+
+Note that I've excluded specific company names and included the `Remote` keyword to find job openings for remote work. Also, I've used parentheses to group the search terms for better readability.

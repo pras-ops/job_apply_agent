@@ -1,0 +1,2316 @@
+{
+  "career_pages": [
+    {
+      "company": "Google",
+      "url": "https://careers.google.com/"
+    },
+    {
+      "company": "Microsoft",
+      "url": "https://careers.microsoft.com/"
+    },
+    {
+      "company": "Amazon",
+      "url": "https://www.amazon.jobs/"
+    },
+    {
+      "company": "Apple",
+      "url": "https://jobs.apple.com/"
+    },
+    {
+      "company": "Facebook (Meta)",
+      "url": "https://www.metacareers.com/"
+    },
+    {
+      "company": "Tesla",
+      "url": "https://www.tesla.com/careers"
+    },
+    {
+      "company": "Uber",
+      "url": "https://www.uber.com/us/en/careers/"
+    },
+    {
+      "company": "Netflix",
+      "url": "https://jobs.netflix.com/"
+    },
+    {
+      "company": "Spotify",
+      "url": "https://www.spotifyjobs.com/"
+    },
+    {
+      "company": "Visa",
+      "url": "https://usa.visa.com/careers.html"
+    },
+    {
+      "company": "Salesforce",
+      "url": "https://www.salesforce.com/company/careers/"
+    },
+    {
+      "company": "Adobe",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/"
+    },
+    {
+      "company": "Dell",
+      "url": "https://jobs.dell.com/"
+    },
+    {
+      "company": "IBM",
+      "url": "https://www.ibm.com/careers/"
+    },
+    {
+      "company": "Oracle",
+      "url": "https://www.oracle.com/corporate/careers/"
+    },
+    {
+      "company": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/jobs/jobs-at-intel.html"
+    },
+    {
+      "company": "NVIDIA",
+      "url": "https://www.nvidia.com/en-us/about-nvidia/careers/"
+    },
+    {
+      "company": "HP",
+      "url": "https://jobs.hp.com/"
+    },
+    {
+      "company": "Cisco",
+      "url": "https://jobs.cisco.com/"
+    },
+    {
+      "company": "Accenture",
+      "url": "https://www.accenture.com/us-en/careers"
+    },
+    {
+      "company": "Capgemini",
+      "url": "https://www.capgemini.com/careers/"
+    },
+    {
+      "company": "Cognizant",
+      "url": "https://www.cognizant.com/careers"
+    },
+    {
+      "company": "TCS",
+      "url": "https://careers.tcs.com/"
+    },
+    {
+      "company": "Infosys",
+      "url": "https://www.infosys.com/careers/"
+    },
+    {
+      "company": "Wipro",
+      "url": "https://careers.wipro.com/"
+    },
+    {
+      "company": "HCL Technologies",
+      "url": "https://www.hcltech.com/careers/"
+    },
+    {
+      "company": "Tech Mahindra",
+      "url": "https://careers.techmahindra.com/"
+    },
+    {
+      "company": "Zoho",
+      "url": "https://www.zoho.com/careers.html"
+    },
+    {
+      "company": "Paytm",
+      "url": "https://paytm.com/careers/"
+    },
+    {
+      "company": "PhonePe",
+      "url": "https://www.phonepe.com/careers/"
+    },
+    {
+      "company": "Flipkart",
+      "url": "https://www.flipkartcareers.com/"
+    },
+    {
+      "company": "Ola Cabs",
+      "url": "https://www.olacabs.com/careers"
+    },
+    {
+      "company": "BYJU'S",
+      "url": "https://byjus.com/careers/"
+    },
+    {
+      "company": "Zomato",
+      "url": "https://www.zomato.com/careers"
+    },
+    {
+      "company": "Swiggy",
+      "url": "https://careers.swiggy.com/"
+    },
+    {
+      "company": "Urban Company",
+      "url": "https://careers.urbancompany.com/"
+    },
+    {
+      "company": "Meesho",
+      "url": "https://www.meesho.com/jobs"
+    },
+    {
+      "company": "BrowserStack",
+      "url": "https://www.browserstack.com/careers"
+    },
+    {
+      "company": "Rubrik",
+      "url": "https://www.rubrik.com/company/careers"
+    },
+    {
+      "company": "Twilio",
+      "url": "https://www.twilio.com/company/jobs"
+    },
+    {
+      "company": "Slack",
+      "url": "https://slack.com/careers"
+    },
+    {
+      "company": "Zoom",
+      "url": "https://careers.zoom.us/"
+    },
+    {
+      "company": "VMware",
+      "url": "https://careers.vmware.com/"
+    },
+    {
+      "company": "Red Hat",
+      "url": "https://www.redhat.com/en/jobs"
+    },
+    {
+      "company": "Qualcomm",
+      "url": "https://www.qualcomm.com/company/careers/"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "url": "https://jobs.paloaltonetworks.com/"
+    },
+    {
+      "company": "Expedia Group",
+      "url": "https://careers.expediagroup.com/jobs/"
+    },
+    {
+      "company": "Booking.com",
+      "url": "https://jobs.booking.com/"
+    },
+    {
+      "company": "Airbnb",
+      "url": "https://careers.airbnb.com/"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "url": "https://careers.jpmorgan.com/"
+    },
+    {
+      "company": "Goldman Sachs",
+      "url": "https://www.goldmansachs.com/careers/"
+    },
+    {
+      "company": "Morgan Stanley",
+      "url": "https://www.morganstanley.com/careers/"
+    },
+    {
+      "company": "Wells Fargo",
+      "url": "https://www.wellsfargo.com/about/careers/"
+    },
+    {
+      "company": "Intuit",
+      "url": "https://www.intuit.com/careers/"
+    },
+    {
+      "company": "Target",
+      "url": "https://corporate.target.com/careers"
+    },
+    {
+      "company": "Walmart",
+      "url": "https://careers.walmart.com/"
+    },
+    {
+      "company": "Tesco",
+      "url": "https://www.tesco-careers.com/"
+    },
+    {
+      "company": "Kroger",
+      "url": "https://jobs.kroger.com/"
+    },
+    {
+      "company": "Costco",
+      "url": "https://www.costco.com/jobs.html"
+    },
+    {
+      "company": "Home Depot",
+      "url": "https://careers.homedepot.com/"
+    },
+    {
+      "company": "Lowe's",
+      "url": "https://jobs.lowes.com/"
+    },
+    {
+      "company": "Best Buy",
+      "url": "https://www.bestbuy-jobs.com/"
+    },
+    {
+      "company": "CVS Health",
+      "url": "https://jobs.cvshealth.com/"
+    },
+    {
+      "company": "UnitedHealth Group",
+      "url": "https://careers.unitedhealthgroup.com/"
+    },
+    {
+      "company": "Anthem",
+      "url": "https://www.antheminc.com/careers"
+    },
+    {
+      "company": "Kaiser Permanente",
+      "url": "https://www.kaiserpermanentejobs.org/"
+    },
+    {
+      "company": "American Airlines",
+      "url": "https://jobs.aa.com/"
+    },
+    {
+      "company": "Delta Air Lines",
+      "url": "https://delta.avature.net/careers"
+    },
+    {
+      "company": "Southwest Airlines",
+      "url": "https://careers.southwestair.com/"
+    },
+    {
+      "company": "FedEx",
+      "url": "https://careers.fedex.com/"
+    },
+    {
+      "company": "UPS",
+      "url": "https://www.jobs-ups.com/"
+    },
+    {
+      "company": "DHL",
+      "url": "https://careers.dhl.com/"
+    },
+    {
+      "company": "Maersk",
+      "url": "https://www.maersk.com/careers"
+    },
+    {
+      "company": "Siemens",
+      "url": "https://new.siemens.com/global/en/company/jobs.html"
+    },
+    {
+      "company": "General Electric",
+      "url": "https://jobs.gecareers.com/global/en"
+    },
+    {
+      "company": "3M",
+      "url": "https://jobs.3m.com/"
+    },
+    {
+      "company": "Boeing",
+      "url": "https://jobs.boeing.com/"
+    },
+    {
+      "company": "Lockheed Martin",
+      "url": "https://www.lockheedmartinjobs.com/"
+    },
+    {
+      "company": "Raytheon Technologies",
+      "url": "https://careers.rtx.com/"
+    },
+    {
+      "company": "Northrop Grumman",
+      "url": "https://www.northropgrumman.com/careers/"
+    },
+    {
+      "company": "General Motors",
+      "url": "https://search-careers.gm.com/"
+    },
+    {
+      "company": "Ford",
+      "url": "https://corporate.ford.com/careers.html"
+    },
+    {
+      "company": "Toyota",
+      "url": "https://www.toyota.com/careers/"
+    },
+    {
+      "company": "Volkswagen",
+      "url": "https://www.volkswagenag.com/en/careers.html"
+    },
+    {
+      "company": "BMW Group",
+      "url": "https://www.bmwgroup.com/en/careers.html"
+    },
+    {
+      "company": "Mercedes-Benz",
+      "url": "https://group.mercedes-benz.com/careers/"
+    },
+    {
+      "company": "Audi",
+      "url": "https://www.audi.com/careers/en.html"
+    },
+    {
+      "company": "Hyundai",
+      "url": "https://www.hyundai.com/worldwide/en/careers"
+    },
+    {
+      "company": "Nissan",
+      "url": "https://www.nissanusa.com/careers.html"
+    },
+    {
+      "company": "Honda",
+      "url": "https://www.honda.com/careers"
+    },
+    {
+      "company": "Sony",
+      "url": "https://www.sony.com/en/SonyInfo/Careers/"
+    },
+    {
+      "company": "LG",
+      "url": "https://www.lg.com/global/careers"
+    },
+    {
+      "company": "Samsung",
+      "url": "https://www.samsungcareers.com/"
+    },
+    {
+      "company": "Panasonic",
+      "url": "https://career.panasonic.com/"
+    },
+    {
+      "company": "Philips",
+      "url": "https://www.careers.philips.com/"
+    },
+    {
+      "company": "Bosch",
+      "url": "https://www.bosch.com/careers/"
+    },
+    {
+      "company": "ABB",
+      "url": "https://new.abb.com/careers"
+    },
+    {
+      "company": "Schneider Electric",
+      "url": "https://www.se.com/ww/en/about-us/careers/"
+    },
+    {
+      "company": "GlaxoSmithKline (GSK)",
+      "url": "https://www.gsk.com/en-gb/careers/"
+    },
+    {
+      "company": "Pfizer",
+      "url": "https://www.pfizer.com/careers"
+    },
+    {
+      "company": "Novartis",
+      "url": "https://www.novartis.com/careers"
+    },
+    {
+      "company": "Roche",
+      "url": "https://www.roche.com/careers.htm"
+    },
+    {
+      "company": "Merck",
+      "url": "https://www.merck.com/careers/"
+    },
+    {
+      "company": "Johnson & Johnson",
+      "url": "https://jobs.jnj.com/"
+    },
+    {
+      "company": "Procter & Gamble",
+      "url": "https://www.pgcareers.com/"
+    },
+    {
+      "company": "Unilever",
+      "url": "https://www.unilever.com/careers/"
+    },
+    {
+      "company": "Nestlé",
+      "url": "https://www.nestle.com/jobs"
+    },
+    {
+      "company": "PepsiCo",
+      "url": "https://www.pepsicojobs.com/"
+    },
+    {
+      "company": "Coca-Cola",
+      "url": "https://www.coca-colacompany.com/careers"
+    },
+    {
+      "company": "L'Oréal",
+      "url": "https://careers.loreal.com/"
+    },
+    {
+      "company": "Estée Lauder",
+      "url": "https://www.elcompaniescareers.com/"
+    },
+    {
+      "company": "Nike",
+      "url": "https://jobs.nike.com/"
+    },
+    {
+      "company": "Adidas",
+      "url": "https://careers.adidas-group.com/"
+    },
+    {
+      "company": "Under Armour",
+      "url": "https://careers.underarmour.com/"
+    },
+    {
+      "company": "H&M",
+      "url": "https://career.hm.com/"
+    },
+    {
+      "company": "Zara (Inditex)",
+      "url": "https://www.inditexcareers.com/"
+    },
+    {
+      "company": "IKEA",
+      "url": "https://www.ikea.com/us/en/this-is-ikea/work-with-us/"
+    },
+    {
+      "company": "Starbucks",
+      "url": "https://www.starbucks.com/careers/"
+    },
+    {
+      "company": "McDonald's",
+      "url": "https://careers.mcdonalds.com/"
+    },
+    {
+      "company": "Burger King",
+      "url": "https://www.bkcareers.com/"
+    },
+    {
+      "company": "Yum! Brands",
+      "url": "https://www.yum.com/careers"
+    },
+    {
+      "company": "Dunkin'",
+      "url": "https://www.dunkindonuts.com/en/careers"
+    },
+    {
+      "company": "Subway",
+      "url": "https://www.subway.com/en-us/careers"
+    },
+    {
+      "company": "Chipotle",
+      "url": "https://careers.chipotle.com/"
+    },
+    {
+      "company": "Whole Foods Market",
+      "url": "https://careers.wholefoodsmarket.com/"
+    },
+    {
+      "company": "Trader Joe's",
+      "url": "https://www.traderjoes.com/careers"
+    },
+    {
+      "company": "Costco Wholesale",
+      "url": "https://www.costco.com/jobs.html"
+    },
+    {
+      "company": "Target Corporation",
+      "url": "https://corporate.target.com/careers"
+    },
+    {
+      "company": "Best Buy Co.",
+      "url": "https://www.bestbuy-jobs.com/"
+    },
+    {
+      "company": "Lowe's Companies",
+      "url": "https://jobs.lowes.com/"
+    },
+    {
+      "company": "Home Depot U.S.A",
+      "url": "https://careers.homedepot.com/"
+    },
+    {
+      "company": "TJX Companies",
+      "url": "https://www.tjx.com/careers"
+    },
+    {
+      "company": "Dollar General",
+      "url": "https://www.dollargeneral.com/careers"
+    },
+    {
+      "company": "Dollar Tree",
+      "url": "https://jobs.dollartree.com/"
+    },
+    {
+      "company": "AutoZone",
+      "url": "https://www.autozone.com/careers"
+    },
+    {
+      "company": "O'Reilly Auto Parts",
+      "url": "https://www.oreillyauto.com/careers"
+    },
+    {
+      "company": "Advance Auto Parts",
+      "url": "https://careers.advanceautoparts.com/"
+    },
+    {
+      "company": "PetSmart",
+      "url": "https://careers.petsmart.com/"
+    },
+    {
+      "company": "Petco",
+      "url": "https://jobs.petco.com/"
+    },
+    {
+      "company": "REI",
+      "url": "https://www.rei.com/careers"
+    },
+    {
+      "company": "Accenture India",
+      "url": "https://www.accenture.com/in-en/careers"
+    },
+    {
+      "company": "Capgemini India",
+      "url": "https://www.capgemini.com/in-en/careers/"
+    },
+    {
+      "company": "Cognizant India",
+      "url": "https://www.cognizant.com/careers/"
+    },
+    {
+      "company": "IBM India",
+      "url": "https://www.ibm.com/in-en/employment/"
+    },
+    {
+      "company": "Unacademy",
+      "url": "https://unacademy.com/careers"
+    },
+    {
+      "company": "Vedantu",
+      "url": "https://www.vedantu.com/careers"
+    },
+    {
+      "company": "Freshworks",
+      "url": "https://www.freshworks.com/company/careers"
+    },
+    {
+      "company": "Zoho Corporation",
+      "url": "https://www.zoho.com/careers.html"
+    },
+    {
+      "company": "CRED",
+      "url": "https://www.cred.club/careers"
+    },
+    {
+      "company": "Myntra",
+      "url": "https://www.myntra.com/careers"
+    },
+    {
+      "company": "Nykaa",
+      "url": "https://www.nykaa.com/careers"
+    },
+    {
+      "company": "Nestlé India",
+      "url": "https://www.nestle.in/jobs/search-jobs?country=IN"
+    },
+    {
+      "company": "Reliance Industries",
+      "url": "https://www.ril.com/Careers.aspx"
+    },
+    {
+      "company": "Tata Motors",
+      "url": "https://www.tatamotors.com/careers/"
+    },
+    {
+      "company": "Tata Steel",
+      "url": "https://www.tatasteel.com/careers"
+    },
+    {
+      "company": "Tata Power",
+      "url": "https://www.tatapower.com/careers"
+    },
+    {
+      "company": "JSW Steel",
+      "url": "https://www.jsw.in/careers"
+    },
+    {
+      "company": "Hero MotoCorp",
+      "url": "https://jobs.heromotocorp.com/"
+    },
+    {
+      "company": "TVS Motor Company",
+      "url": "https://www.tvsmotor.com/careers"
+    },
+    {
+      "company": "ICICI Bank",
+      "url": "https://www.icicicareers.com/"
+    },
+    {
+      "company": "HDFC Bank",
+      "url": "https://www.hdfcbank.com/careers"
+    },
+    {
+      "company": "Kotak Mahindra Bank",
+      "url": "https://www.kotak.com/en/careers.html"
+    },
+    {
+      "company": "Axis Bank",
+      "url": "https://www.axisbank.com/careers"
+    },
+    {
+      "company": "State Bank of India",
+      "url": "https://www.sbi.co.in/web/careers"
+    },
+    {
+      "company": "Mahindra & Mahindra",
+      "url": "https://www.mahindra.com/careers"
+    },
+    {
+      "company": "Larsen & Toubro (L&T)",
+      "url": "https://www.larsentoubro.com/corporate/careers/"
+    },
+    {
+      "company": "Adani Group",
+      "url": "https://www.adani.com/careers"
+    },
+    {
+      "company": "Bharti Airtel",
+      "url": "https://www.airtel.in/careers/"
+    },
+    {
+      "company": "Vedanta Group",
+      "url": "https://careers.vedantaresources.com/"
+    },
+    {
+      "company": "ZEEL (Zee Entertainment)",
+      "url": "https://www.zee.com/in/careers"
+    },
+    {
+      "company": "BigBasket",
+      "url": "https://www.bigbasket.com/careers/"
+    },
+    {
+      "company": "OYO Rooms",
+      "url": "https://www.oyorooms.com/careers"
+    },
+    {
+      "company": "Ather Energy",
+      "url": "https://www.atherenergy.com/careers"
+    },
+    {
+      "company": "Dream11",
+      "url": "https://www.dream11.com/careers"
+    },
+    {
+      "company": "NoBroker",
+      "url": "https://www.nobroker.in/careers"
+    },
+    {
+      "company": "Quikr",
+      "url": "https://www.quikr.com/careers"
+    },
+    {
+      "company": "Udaan",
+      "url": "https://www.udaan.com/careers"
+    },
+    {
+      "company": "InMobi",
+      "url": "https://www.inmobi.com/careers"
+    },
+    {
+      "company": "Razorpay",
+      "url": "https://razorpay.com/careers/"
+    },
+    {
+      "company": "ShareChat",
+      "url": "https://sharechat.com/careers"
+    },
+    {
+      "company": "Zerodha",
+      "url": "https://zerodha.com/careers"
+    },
+    {
+      "company": "Groww",
+      "url": "https://groww.in/careers"
+    },
+    {
+      "company": "PayU India",
+      "url": "https://corporate.payu.com/careers/"
+    },
+    {
+      "company": "Jio Platforms",
+      "url": "https://careers.jio.com/"
+    },
+    {
+      "company": "Tata 1mg",
+      "url": "https://www.1mg.com/jobs"
+    },
+    {
+      "company": "UpGrad",
+      "url": "https://www.upgrad.com/careers/"
+    },
+    {
+      "company": "CarDekho",
+      "url": "https://careers.cardekho.com/"
+    },
+    {
+      "company": "PolicyBazaar",
+      "url": "https://www.policybazaar.com/careers"
+    },
+    {
+      "company": "Dunzo",
+      "url": "https://www.dunzo.com/careers"
+    },
+    {
+      "company": "Delhivery",
+      "url": "https://www.delhivery.com/careers"
+    },
+    {
+      "company": "Blue Dart",
+      "url": "https://www.bluedart.com/careers"
+    },
+    {
+      "company": "Dream Sports",
+      "url": "https://careers.dreamsports.group/"
+    },
+    {
+      "company": "CureFit",
+      "url": "https://www.cure.fit/careers"
+    },
+    {
+      "company": "Acko",
+      "url": "https://www.acko.com/careers/"
+    },
+    {
+      "company": "Cleartax",
+      "url": "https://cleartax.in/careers"
+    },
+    {
+      "company": "Ujjivan Bank",
+      "url": "https://www.ujjivan.com/careers"
+    },
+    {
+      "company": "IDFC First Bank",
+      "url": "https://www.idfcfirstbank.com/careers"
+    },
+    {
+      "company": "Yes Bank",
+      "url": "https://www.yesbank.in/careers"
+    },
+    {
+      "company": "NPCI",
+      "url": "https://www.npci.org.in/careers"
+    },
+    {
+      "company": "ISRO",
+      "url": "https://www.isro.gov.in/careers"
+    },
+    {
+      "company": "DRDO",
+      "url": "https://www.drdo.gov.in/careers"
+    },
+    {
+      "company": "BharatPe",
+      "url": "https://bharatpe.com/careers"
+    },
+    {
+      "company": "Pine Labs",
+      "url": "https://www.pinelabs.com/careers"
+    },
+    {
+      "company": "Bharat Electronics (BEL)",
+      "url": "https://bel-india.in/careers"
+    },
+    {
+      "company": "BHEL",
+      "url": "https://careers.bhel.in/"
+    },
+    {
+      "company": "IOCL",
+      "url": "https://iocl.com/careers"
+    },
+    {
+      "company": "ONGC",
+      "url": "https://ongcindia.com/careers"
+    },
+    {
+      "company": "Hindustan Aeronautics (HAL)",
+      "url": "https://hal-india.co.in/careers"
+    },
+    {
+      "company": "Licious",
+      "url": "https://www.licious.in/careers"
+    },
+    {
+      "company": "Country Delight",
+      "url": "https://www.countrydelight.in/careers"
+    },
+    {
+      "company": "Blinkit",
+      "url": "https://blinkit.com/careers"
+    },
+    {
+      "company": "Zepto",
+      "url": "https://www.zeptonow.com/careers"
+    },
+    {
+      "company": "Tata Digital",
+      "url": "https://www.tatadigital.com/careers"
+    },
+    {
+      "company": "Tata Elxsi",
+      "url": "https://www.tataelxsi.com/careers"
+    },
+    {
+      "company": "Persistent Systems",
+      "url": "https://www.persistent.com/careers/"
+    },
+    {
+      "company": "L&T Infotech (LTIMindtree)",
+      "url": "https://www.ltimindtree.com/careers/"
+    },
+    {
+      "company": "Mindtree",
+      "url": "https://www.mindtree.com/careers"
+    },
+    {
+      "company": "Mu Sigma",
+      "url": "https://www.mu-sigma.com/careers/"
+    },
+    {
+      "company": "Fractal Analytics",
+      "url": "https://www.fractal.ai/careers/"
+    },
+    {
+      "company": "Sigmoid",
+      "url": "https://sigmoid.com/careers"
+    },
+    {
+      "company": "DataWeave",
+      "url": "https://dataweave.com/careers/"
+    },
+    {
+      "company": "Postman India",
+      "url": "https://www.postman.com/company/careers/"
+    },
+    {
+      "company": "Chargebee",
+      "url": "https://www.chargebee.com/careers/"
+    },
+    {
+      "company": "Khatabook",
+      "url": "https://khatabook.com/careers"
+    },
+    {
+      "company": "Niyo Solutions",
+      "url": "https://www.goniyo.com/careers"
+    },
+    {
+      "company": "Juspay",
+      "url": "https://juspay.in/careers"
+    },
+    {
+      "company": "Ola Electric",
+      "url": "https://olaelectric.com/careers"
+    },
+    {
+      "company": "Lenskart",
+      "url": "https://www.lenskart.com/careers"
+    },
+    {
+      "company": "Titan Company",
+      "url": "https://www.titancompany.in/careers"
+    },
+    {
+      "company": "Tata Consumer Products",
+      "url": "https://www.tataconsumer.com/careers"
+    },
+    {
+      "company": "Asian Paints",
+      "url": "https://www.asianpaints.com/careers"
+    },
+    {
+      "company": "Havells",
+      "url": "https://www.havells.com/en/careers.html"
+    },
+    {
+      "company": "Marico",
+      "url": "https://marico.com/india/careers"
+    },
+    {
+      "company": "Bajaj Finserv",
+      "url": "https://www.bajajfinserv.in/careers"
+    },
+    {
+      "company": "Bajaj Auto",
+      "url": "https://www.bajajauto.com/careers"
+    },
+    {
+      "company": "TVS Credit",
+      "url": "https://www.tvscredit.com/careers"
+    },
+    {
+      "company": "Tata Play",
+      "url": "https://www.tataplay.com/careers"
+    },
+    {
+      "company": "HDFC Life",
+      "url": "https://www.hdfclife.com/careers"
+    },
+    {
+      "company": "ICICI Prudential",
+      "url": "https://www.iciciprulife.com/careers"
+    },
+    {
+      "company": "Kotak Life",
+      "url": "https://www.kotaklife.com/careers"
+    },
+    {
+      "company": "Reliance Retail",
+      "url": "https://www.relianceretail.com/careers.html"
+    },
+    {
+      "company": "DMart",
+      "url": "https://www.dmartindia.com/careers"
+    },
+    {
+      "company": "Tata CLiQ",
+      "url": "https://www.tatacliq.com/careers"
+    },
+    {
+      "company": "JioMart",
+      "url": "https://careers.jio.com/"
+    },
+    {
+      "company": "Reliance Jio",
+      "url": "https://careers.jio.com/"
+    },
+    {
+      "company": "Tata Communications",
+      "url": "https://www.tatacommunications.com/careers/"
+    },
+    {
+      "company": "LSEG India",
+      "url": "https://www.lseg.com/en/careers"
+    },
+    {
+      "company": "HSBC India",
+      "url": "https://www.hsbc.co.in/careers/"
+    },
+    {
+      "company": "Standard Chartered India",
+      "url": "https://www.sc.com/in/careers"
+    },
+    {
+      "company": "Barclays India",
+      "url": "https://home.barclays/careers/"
+    },
+    {
+      "company": "Citibank India",
+      "url": "https://www.citi.com/careers"
+    },
+    {
+      "company": "BNP Paribas India",
+      "url": "https://group.bnpparibas/en/careers"
+    },
+    {
+      "company": "Navi",
+      "url": "https://navi.com/careers"
+    },
+    {
+      "company": "OfBusiness",
+      "url": "https://ofbusiness.com/careers"
+    },
+    {
+      "company": "Razor Group India",
+      "url": "https://www.razor-group.com/careers"
+    },
+    {
+      "company": "Blue Tokai Coffee",
+      "url": "https://bluetokaicoffee.com/pages/careers"
+    },
+    {
+      "company": "Chaayos",
+      "url": "https://www.chaayos.com/careers"
+    },
+    {
+      "company": "Curefoods",
+      "url": "https://curefoods.com/careers"
+    },
+    {
+      "company": "Airtel Payments Bank",
+      "url": "https://www.airtel.in/careers"
+    },
+    {
+      "company": "Wakefit",
+      "url": "https://www.wakefit.co/careers"
+    },
+    {
+      "company": "Zeta Suite",
+      "url": "https://www.zeta.tech/careers"
+    },
+    {
+      "company": "Jio Financial Services",
+      "url": "https://www.jiofinancialservices.com/careers"
+    },
+    {
+      "company": "Tata Neu",
+      "url": "https://www.tatadigital.com/careers"
+    },
+    {
+      "company": "Aditya Birla Group",
+      "url": "https://careers.adityabirla.com/"
+    },
+    {
+      "company": "Hindustan Unilever Ltd",
+      "url": "https://careers.unilever.com/india/"
+    },
+    {
+      "company": "ITC Limited",
+      "url": "https://www.itcportal.com/careers/index.aspx"
+    },
+    {
+      "company": "Deloitte India",
+      "url": "https://www2.deloitte.com/in/en/careers.html"
+    },
+    {
+      "company": "EY India",
+      "url": "https://www.ey.com/en_in/careers"
+    },
+    {
+      "company": "SAP Labs India",
+      "url": "https://jobs.sap.com/"
+    },
+    {
+      "company": "WNS Global Services",
+      "url": "https://careers.wns.com/"
+    },
+    {
+      "company": "Snapdeal",
+      "url": "https://www.snapdeal.com/page/careers"
+    },
+    {
+      "company": "Nissan India",
+      "url": "https://www.nissan.in/about-nissan/careers.html"
+    },
+    {
+      "company": "Siemens India",
+      "url": "https://new.siemens.com/in/en/company/jobs.html"
+    },
+    {
+      "company": "Philips India",
+      "url": "https://www.careers.philips.com/in/en"
+    },
+    {
+      "company": "PepsiCo India",
+      "url": "https://www.pepsicojobs.com/india/home"
+    },
+    {
+      "company": "Coca-Cola India",
+      "url": "https://www.coca-colaindia.com/careers"
+    },
+    {
+      "company": "Johnson & Johnson India",
+      "url": "https://www.jnj.in/careers"
+    },
+    {
+      "company": "Genpact India",
+      "url": "https://jobs.genpact.com/"
+    },
+    {
+      "company": "NTT DATA India",
+      "url": "https://www.nttdata.com/global/en/careers/"
+    },
+    {
+      "company": "HARMAN India",
+      "url": "https://careers.harman.com/"
+    },
+    {
+      "company": "YASH Technologies",
+      "url": "https://www.yash.com/careers"
+    },
+    {
+      "company": "Cornerstone OnDemand India",
+      "url": "https://careers.cornerstoneondemand.com/"
+    },
+    {
+      "company": "Quick Heal",
+      "url": "https://www.quickheal.co.in/careers"
+    },
+    {
+      "company": "D Mart (Avenue Supermarts)",
+      "url": "https://www.dmartindia.com/careers"
+    },
+    {
+      "company": "Haier India",
+      "url": "https://www.haier.com/in/careers"
+    },
+    {
+      "company": "Hitachi India",
+      "url": "https://www.hitachi.co.in/careers"
+    },
+    {
+      "company": "Fujitsu India",
+      "url": "https://www.fujitsu.com/in/about/careers"
+    },
+    {
+      "company": "Pepperfry",
+      "url": "https://www.pepperfry.com/careers"
+    },
+    {
+      "company": "FirstCry",
+      "url": "https://www.firstcry.com/careers"
+    },
+    {
+      "company": "OPPO India",
+      "url": "https://www.oppo.com/in/careers"
+    },
+    {
+      "company": "Vivo India",
+      "url": "https://www.vivo.com/in/careers"
+    },
+    {
+      "company": "Realme India",
+      "url": "https://www.realme.com/in/careers"
+    },
+    {
+      "company": "Grofers (Blinkit)",
+      "url": "https://www.grofers.com/careers"
+    },
+    {
+      "company": "Blue Star India",
+      "url": "https://www.bluestarindia.com/careers"
+    },
+    {
+      "company": "Godrej Appliances",
+      "url": "https://www.godrejappliances.com/careers"
+    },
+    {
+      "company": "Ashok Leyland",
+      "url": "https://www.ashokleyland.com/careers"
+    },
+    {
+      "company": "Nothing Tech",
+      "url": "https://www.nothing.tech/careers"
+    },
+    {
+      "company": "LinkedIn Asia Pacific",
+      "url": "https://careers.linkedin.com/"
+    },
+    {
+      "company": "Uber India",
+      "url": "https://www.uber.com/careers"
+    },
+    {
+      "company": "TikTok (ByteDance) Careers",
+      "url": "https://careers.tiktok.com/"
+    },
+    {
+      "company": "Sea Group (Shopee/SCareers)",
+      "url": "https://www.seagroup.com/careers"
+    },
+    {
+      "company": "Stripe India",
+      "url": "https://stripe.com/jobs"
+    },
+    {
+      "company": "Square (Block) India",
+      "url": "https://squareup.com/careers"
+    },
+    {
+      "company": "Swvl India",
+      "url": "https://www.swvl.com/careers"
+    },
+    {
+      "company": "ABB India",
+      "url": "https://new.abb.com/in/careers"
+    },
+    {
+      "company": "Abbott India",
+      "url": "https://www.abbott.com/careers.html"
+    },
+    {
+      "company": "Alstom India",
+      "url": "https://www.alstom.com/careers"
+    },
+    {
+      "company": "Barclays Global Services (India)",
+      "url": "https://www.barclays.co.uk/careers"
+    },
+    {
+      "company": "AT&T India",
+      "url": "https://www.att.jobs/"
+    },
+    {
+      "company": "Cisco Systems India",
+      "url": "https://jobs.cisco.com/"
+    },
+    {
+      "company": "Citi Global Services India",
+      "url": "https://www.citigroup.com/citi/careers"
+    },
+    {
+      "company": "Daimler India",
+      "url": "https://www.daimler.com/career"
+    },
+    {
+      "company": "Mphasis",
+      "url": "https://careers.mphasis.com/"
+    },
+    {
+      "company": "Rajesh Exports",
+      "url": "https://www.rajeshexports.com/careers"
+    },
+    {
+      "company": "Petronet LNG",
+      "url": "https://www.petronetlng.com/careers"
+    },
+    {
+      "company": "SAIL (Steel Authority of India Ltd.)",
+      "url": "https://www.sail.co.in/careers"
+    },
+    {
+      "company": "NMDC Ltd",
+      "url": "https://www.nmdc.co.in/careers"
+    },
+    {
+      "company": "Power Grid Corporation of India",
+      "url": "https://www.powergrid.in/careers"
+    },
+    {
+      "company": "Coal India Ltd",
+      "url": "https://www.coalindia.in/careers"
+    },
+    {
+      "company": "Hindustan Zinc",
+      "url": "https://www.hzlindia.com/careers"
+    },
+    {
+      "company": "Pidilite Industries",
+      "url": "https://careers.pidilite.com/"
+    },
+    {
+      "company": "Britannia Industries",
+      "url": "https://www.britannia.co.in/careers"
+    },
+    {
+      "company": "Adani Ports & SEZ",
+      "url": "https://www.adani.com/careers"
+    },
+    {
+      "company": "Adani Power",
+      "url": "https://www.adanipower.com/careers"
+    },
+    {
+      "company": "Adani Green Energy",
+      "url": "https://www.adanigreenenergy.com/careers"
+    },
+    {
+      "company": "Adani Transmission",
+      "url": "https://www.adanitransmission.com/careers"
+    },
+    {
+      "company": "Adani Total Gas",
+      "url": "https://www.adanitotalgas.com/careers"
+    },
+    {
+      "company": "Adani Wilmar",
+      "url": "https://www.adaniwilmar.com/careers"
+    },
+    {
+      "company": "Info Edge India",
+      "url": "https://www.infoedge.in/careers"
+    },
+    {
+      "company": "DXC Technology India",
+      "url": "https://www.dxc.technology/careers"
+    },
+    {
+      "company": "HashedIn by Deloitte",
+      "url": "https://www.hashedin.com/careers"
+    },
+    {
+      "company": "Hexaware Technologies",
+      "url": "https://hexaware.com/careers"
+    },
+    {
+      "company": "Nagarro",
+      "url": "https://career.nagarro.com/"
+    },
+    {
+      "company": "Revature",
+      "url": "https://www.revature.com/careers"
+    },
+    {
+      "company": "Fidelity Investments India",
+      "url": "https://jobs.fidelity.com/"
+    },
+    {
+      "company": "Cargill India",
+      "url": "https://www.cargill.com/careers"
+    },
+    {
+      "company": "American Express India",
+      "url": "https://careers.americanexpress.com/"
+    },
+    {
+      "company": "Databricks India",
+      "url": "https://databricks.com/company/careers"
+    },
+    {
+      "company": "Cloudera India",
+      "url": "https://www.cloudera.com/careers.html"
+    },
+    {
+      "company": "Akamai India",
+      "url": "https://www.akamai.com/careers/"
+    },
+    {
+      "company": "AppDynamics India",
+      "url": "https://www.appdynamics.com/company/careers"
+    },
+    {
+      "company": "Arista Networks",
+      "url": "https://www.arista.com/en/careers"
+    },
+    {
+      "company": "Atlan",
+      "url": "https://atlan.com/careers"
+    },
+    {
+      "company": "DE Shaw India",
+      "url": "https://www.deshaw.com/careers"
+    },
+    {
+      "company": "FamPay",
+      "url": "https://www.fampay.in/careers"
+    },
+    {
+      "company": "Publicis Sapient India",
+      "url": "https://www.publicissapient.com/careers"
+    },
+    {
+      "company": "Tekion India",
+      "url": "https://www.tekion.com/careers"
+    },
+    {
+      "company": "Rippling India",
+      "url": "https://www.rippling.com/careers"
+    },
+    {
+      "company": "Rocketlane",
+      "url": "https://rocketlane.com/careers"
+    },
+    {
+      "company": "SuperOps.ai",
+      "url": "https://www.superops.ai/careers"
+    },
+    {
+      "company": "Zscaler India",
+      "url": "https://www.zscaler.com/careers"
+    },
+    {
+      "company": "Zynga India (Take-Two)",
+      "url": "https://www.zynga.com/careers"
+    },
+    {
+      "company": "Honda R&D India",
+      "url": "https://www.hondaindia.com/careers"
+    },
+    {
+      "company": "KPMG India",
+      "url": "https://home.kpmg/xx/en/home/careers.html"
+    },
+    {
+      "company": "Lenovo India",
+      "url": "https://www.lenovo.com/in/careers"
+    },
+    {
+      "company": "Lexmark India",
+      "url": "https://www.lexmark.com/en_us/careers.html"
+    },
+    {
+      "company": "Mahindra Comviva",
+      "url": "https://www.comviva.com/careers"
+    },
+    {
+      "company": "Mahindra Group Global IT",
+      "url": "https://careers.mahindra.com/"
+    },
+    {
+      "company": "Microland",
+      "url": "https://www.microland.com/careers"
+    },
+    {
+      "company": "Atlassian",
+      "url": "https://www.atlassian.com/company/careers"
+    },
+    {
+      "company": "Boeing India",
+      "url": "https://jobs.boeing.com/"
+    },
+    {
+      "company": "Honeywell India",
+      "url": "https://careers.honeywell.com/"
+    },
+    {
+      "company": "Hyundai Motor India",
+      "url": "https://www.hyundai.com/in/en/careers"
+    },
+    {
+      "company": "Nokia Careers",
+      "url": "https://www.nokia.com/about-us/careers"
+    },
+    {
+      "company": "Ranbaxy (Legacy)",
+      "url": "https://www.sunpharma.com/careers"
+    },
+    {
+      "company": "AlphaGrep",
+      "url": "https://alphagrep.com/careers"
+    },
+    {
+      "company": "Hitech International Pvt. Ltd.",
+      "url": "https://hitechindia.com/careers"
+    },
+    {
+      "company": "Tega Industries",
+      "url": "https://www.tegaindustries.com/careers"
+    },
+    {
+      "company": "Sona Koyo Steering Systems",
+      "url": "https://sonakoyogroup.com/careers"
+    },
+    {
+      "company": "United Spirits Ltd",
+      "url": "https://www.diageoindia.com/careers"
+    },
+    {
+      "company": "Arcadian Technocrats",
+      "url": "https://arcadian.co.in/careers"
+    },
+    {
+      "company": "Acropetal Technologies Ltd.",
+      "url": "https://acropetal.com/careers"
+    },
+    {
+      "company": "GreyOrange",
+      "url": "https://www.greyorange.com/company/careers/"
+    },
+    {
+      "company": "Tide (India)",
+      "url": "https://www.tide.co/careers"
+    },
+    {
+      "company": "Pocket FM (India)",
+      "url": "https://pocketfm.com/careers"
+    },
+    {
+      "company": "Nirvana Tech",
+      "url": "https://www.nirvanatech.com/careers"
+    },
+    {
+      "company": "Massive Mobility",
+      "url": "https://massivemobility.in/careers"
+    },
+    {
+      "company": "AirAsia India",
+      "url": "https://www.airasia.com/careers"
+    },
+    {
+      "company": "Ola Electric Mobility",
+      "url": "https://olaelectric.com/careers"
+    },
+    {
+      "company": "JetSynthesys",
+      "url": "https://jetsynthesys.com/careers/"
+    },
+    {
+      "company": "City Fibre Labs",
+      "url": "https://cityfibre.in/careers/"
+    },
+    {
+      "company": "Ficci Careers",
+      "url": "https://www.ficci.in/career.asp"
+    },
+    {
+      "company": "CII Careers",
+      "url": "https://www.cii.in/careers-detail.aspx?enc=8WHCpX2rwp0="
+    },
+    {
+      "company": "Redcliffe Labs",
+      "url": "https://www.redcliffelabs.com/careers"
+    },
+    {
+      "company": "Yugam AI",
+      "url": "https://yugamai.com/careers"
+    },
+    {
+      "company": "FamPay Careers",
+      "url": "https://www.fampay.in/careers"
+    },
+    {
+      "company": "Tekion India",
+      "url": "https://www.tekion.com/careers"
+    },
+    {
+      "company": "Cargill India",
+      "url": "https://www.cargill.com/careers"
+    },
+    {
+      "company": "American Express India HR",
+      "url": "https://careers.americanexpress.com/"
+    },
+    {
+      "company": "Cloudera Careers (India)",
+      "url": "https://www.cloudera.com/careers/"
+    },
+    {
+      "company": "Akamai Careers (India)",
+      "url": "https://www.akamai.com/careers/"
+    },
+    {
+      "company": "Arista Networks Careers",
+      "url": "https://www.arista.com/en/careers"
+    },
+    {
+      "company": "Publicis Sapient India",
+      "url": "https://www.publicissapient.com/careers"
+    },
+    {
+      "company": "AppDynamics (India)",
+      "url": "https://www.appdynamics.com/company/careers"
+    },
+    {
+      "company": "Zscaler Careers India",
+      "url": "https://www.zscaler.com/careers"
+    },
+    {
+      "company": "Databricks Careers",
+      "url": "https://databricks.com/company/careers"
+    },
+    {
+      "company": "Fidelity Investments India",
+      "url": "https://jobs.fidelity.com/"
+    },
+    {
+      "company": "Rippling Careers India",
+      "url": "https://www.rippling.com/careers"
+    },
+    {
+      "company": "Rocketlane Careers",
+      "url": "https://rocketlane.com/careers"
+    },
+    {
+      "company": "Atlan Careers",
+      "url": "https://atlan.com/careers"
+    },
+    {
+      "company": "DXC Technology India",
+      "url": "https://www.dxc.technology/careers"
+    },
+    {
+      "company": "Hexaware Careers",
+      "url": "https://hexaware.com/careers"
+    },
+    {
+      "company": "Nagarro Careers",
+      "url": "https://career.nagarro.com/"
+    },
+    {
+      "company": "Revature Careers",
+      "url": "https://www.revature.com/careers"
+    },
+    {
+      "company": "3M India",
+      "url": "https://www.3m.com/3M/en_IN/careers"
+    },
+    {
+      "company": "GE India",
+      "url": "https://jobs.gecareers.com/"
+    },
+    {
+      "company": "Hewlett Packard Enterprise",
+      "url": "https://careers.hpe.com/"
+    },
+    {
+      "company": "Micron Technology",
+      "url": "https://jobs.micron.com/"
+    },
+    {
+      "company": "Broadcom India",
+      "url": "https://www.broadcom.com/careers"
+    },
+    {
+      "company": "Dropbox",
+      "url": "https://www.dropbox.com/jobs"
+    },
+    {
+      "company": "TikTok",
+      "url": "https://careers.tiktok.com/"
+    },
+    {
+      "company": "Revolut",
+      "url": "https://www.revolut.com/careers"
+    },
+    {
+      "company": "Square (Block)",
+      "url": "https://squareup.com/careers"
+    },
+    {
+      "company": "Booking.com",
+      "url": "https://careers.booking.com/"
+    },
+    {
+      "company": "Zalando",
+      "url": "https://jobs.zalando.com"
+    },
+    {
+      "company": "Shopee",
+      "url": "https://careers.shopee.sg/"
+    },
+    {
+      "company": "Sea Group",
+      "url": "https://www.seagroup.com/careers"
+    },
+    {
+      "company": "Grab",
+      "url": "https://www.grab.com/careers"
+    },
+    {
+      "company": "Ford India",
+      "url": "https://corporate.ford.com/careers"
+    },
+    {
+      "company": "Tesla India",
+      "url": "https://www.tesla.com/careers"
+    },
+    {
+      "company": "Panasonic India",
+      "url": "https://www.panasonic.com/in/careers"
+    },
+    {
+      "company": "Sony India",
+      "url": "https://www.sony.co.in/careers"
+    },
+    {
+      "company": "LG India",
+      "url": "https://www.lg.com/in/careers"
+    },
+    {
+      "company": "Bajaj Finance Ltd",
+      "url": "https://www.bajajfinserv.in/careers"
+    },
+    {
+      "company": "Atos / Syntel",
+      "url": "https://atos.net/en/careers"
+    },
+    {
+      "company": "Bombay Stock Exchange (BSE)",
+      "url": "https://www.bseindia.com/careers"
+    },
+    {
+      "company": "eClerx",
+      "url": "https://www.eclerx.com/careers"
+    },
+    {
+      "company": "Deutsche Bank India",
+      "url": "https://www.db.com/careers"
+    },
+    {
+      "company": "NTT DATA",
+      "url": "https://www.nttdata.com/global/en/careers/"
+    },
+    {
+      "company": "S&P Global",
+      "url": "https://careers.spglobal.com/"
+    },
+    {
+      "company": "Jio Careers",
+      "url": "https://careers.jio.com/"
+    },
+    {
+      "company": "Molex India",
+      "url": "https://www.molex.com/molex/global/careers"
+    },
+    {
+      "company": "Infor",
+      "url": "https://www.infor.com/careers"
+    },
+    {
+      "company": "TheMathCompany (MathCo)",
+      "url": "https://mathco.com/careers/"
+    },
+    {
+      "company": "GrayMatter Software Services",
+      "url": "https://www.graymatter.co.in/"
+    },
+    {
+      "company": "Fractal Analytics",
+      "url": "https://fractal.ai/careers/"
+    },
+    {
+      "company": "Tiger Analytics",
+      "url": "https://www.tigeranalytics.com/careers/"
+    },
+    {
+      "company": "Mu Sigma",
+      "url": "https://www.mu-sigma.com/careers/"
+    },
+    {
+      "company": "Sigmoid (Analytics)",
+      "url": "https://www.sigmoid.com/careers/"
+    },
+    {
+      "company": "Tredence",
+      "url": "https://tredence.com/careers/"
+    },
+    {
+      "company": "Manthan (Analytics)",
+      "url": "https://www.manthan.com/careers/"
+    },
+    {
+      "company": "BRIDGEi2i Analytics Solutions",
+      "url": "https://bridgei2i.com/careers/"
+    },
+    {
+      "company": "Cartesian Consulting",
+      "url": "https://www.cartesianconsulting.com/careers"
+    },
+    {
+      "company": "Ab InBev Data & Analytics India",
+      "url": "https://www.ab-inbev.com/careers.html"
+    },
+    {
+      "company": "Dun & Bradstreet India (Analytics)",
+      "url": "https://www.dnb.com/careers"
+    },
+    {
+      "company": "Cognizant Analytics",
+      "url": "https://www.cognizant.com/careers"
+    },
+    {
+      "company": "Accenture Analytics",
+      "url": "https://www.accenture.com/in-en/careers"
+    },
+    {
+      "company": "EY Analytics",
+      "url": "https://www.ey.com/en_in/careers"
+    },
+    {
+      "company": "PwC Data & Analytics",
+      "url": "https://www.pwc.in/careers.html"
+    },
+    {
+      "company": "KPMG Analytics",
+      "url": "https://home.kpmg/xx/en/home/careers.html"
+    },
+    {
+      "company": "Capgemini Insights & Data",
+      "url": "https://www.capgemini.com/careers/"
+    },
+    {
+      "company": "LatentView Analytics",
+      "url": "https://www.latentview.com/careers"
+    },
+    {
+      "company": "ZS Associates (Analytics)",
+      "url": "https://www.zs.com/careers"
+    },
+    {
+      "company": "Razorpay Analytics",
+      "url": "https://razorpay.com/careers/"
+    },
+    {
+      "company": "MakeMyTrip Data Teams",
+      "url": "https://careers.makemytrip.com/"
+    },
+    {
+      "company": "AB InBev Data & Analytics",
+      "url": "https://www.ab-inbev.com/careers.html"
+    },
+    {
+      "company": "Delivery Hero Analytics",
+      "url": "https://careers.deliveryhero.com/"
+    },
+    {
+      "company": "Globant Data/AI Teams India",
+      "url": "https://www.globant.com/careers"
+    },
+    {
+      "company": "Aeris Communications (Data)",
+      "url": "https://aeris.com/careers/"
+    },
+    {
+      "company": "CitiusTech",
+      "url": "https://www.citiustech.com/careers/"
+    },
+    {
+      "company": "Trendlyne",
+      "url": "https://www.trendlyne.com/careers"
+    },
+    {
+      "company": "Intuit (India GCC)",
+      "url": "https://jobs.intuit.com/"
+    },
+    {
+      "company": "Barclays Global Services (Data Teams)",
+      "url": "https://www.barclays.co.uk/careers"
+    },
+    {
+      "company": "McKinsey & Company (India)",
+      "url": "https://www.mckinsey.com/careers"
+    },
+    {
+      "company": "Cisco India Data & Analytics Teams",
+      "url": "https://jobs.cisco.com/"
+    },
+    {
+      "company": "HDFC Bank Data Analytics",
+      "url": "https://www.hdfcbank.com/careers"
+    },
+    {
+      "company": "AB InBev GCC India (Analytics)",
+      "url": "https://www.ab-inbev.com/careers.html"
+    },
+    {
+      "company": "MakeMyTrip Data Teams",
+      "url": "https://careers.makemytrip.com/"
+    },
+    {
+      "company": "Unacademy Data/Analytics Roles",
+      "url": "https://unacademy.com/careers"
+    },
+    {
+      "company": "Oracle India Data Roles",
+      "url": "https://www.oracle.com/corporate/careers/"
+    },
+    {
+      "company": "Cisco Data & Analytics (global)",
+      "url": "https://jobs.cisco.com/"
+    },
+    {
+      "company": "Accenture (Data & AI)",
+      "url": "https://www.accenture.com/in-en/careers"
+    },
+    {
+      "company": "Deloitte (Analytics in India)",
+      "url": "https://www2.deloitte.com/in/en/careers.html"
+    },
+    {
+      "company": "Capgemini (Data Analytics)",
+      "url": "https://www.capgemini.com/careers/"
+    },
+    {
+      "company": "Tata Consultancy Services (Data)",
+      "url": "https://www.tcs.com/careers"
+    },
+    {
+      "company": "Infosys (Data Science)",
+      "url": "https://www.infosys.com/careers"
+    },
+    {
+      "company": "Wipro (Analytics Careers)",
+      "url": "https://careers.wipro.com/"
+    },
+    {
+      "company": "Flipkart Data Teams",
+      "url": "https://jobs.flipkart.com/"
+    },
+    {
+      "company": "Meesho (Data)",
+      "url": "https://www.meesho.com/jobs"
+    },
+    {
+      "company": "HCLTech",
+      "url": "https://www.hcltech.com/careers/careers-in-india"
+    },
+    {
+      "company": "Cognizant",
+      "url": "https://careers.cognizant.com/india-en/"
+    },
+    {
+      "company": "Oracle India",
+      "url": "https://www.oracle.com/in/careers/"
+    },
+    {
+      "company": "JPMorgan Chase India",
+      "url": "https://careers.jpmorgan.com/in/en/home"
+    },
+    {
+      "company": "DTCC India",
+      "url": "https://www.dtcc.com/careers/locations/chennai"
+    },
+    {
+      "company": "Salesforce India",
+      "url": "https://www.salesforce.com/company/careers/locations/india/"
+    },
+    {
+      "company": "Synopsys India",
+      "url": "https://www.synopsys.com/careers/global/south-asia/india.html"
+    },
+    {
+      "company": "Continental India",
+      "url": "https://jobs.continental.com/en/location/india/"
+    },
+    {
+      "company": "Wells Fargo India",
+      "url": "https://www.wellsfargojobs.com/en/locations/wf-india-and-philippines/"
+    },
+    {
+      "company": "ServiceNow India",
+      "url": "https://careers.servicenow.com/locations/apj/india/"
+    },
+    {
+      "company": "Morgan Stanley India",
+      "url": "https://www.morganstanley.com/articles/morgan-stanley-india-careers"
+    },
+    {
+      "company": "Mastercard India",
+      "url": "https://careers.mastercard.com/us/en/pune-india"
+    },
+    {
+      "company": "RTX India",
+      "url": "https://careers.rtx.com/global/en/rtx-india-job-search"
+    },
+    {
+      "company": "Stripe India",
+      "url": "https://stripe.com/in/jobs"
+    },
+    {
+      "company": "Atlassian India",
+      "url": "https://www.atlassian.com/company/careers/all-jobs?location=bengaluru-india"
+    },
+    {
+      "company": "MSCI India",
+      "url": "https://careers.msci.com/job-search?location=India"
+    },
+    {
+      "company": "Eli Lilly India",
+      "url": "https://www.lilly.com/in/careers"
+    },
+    {
+      "company": "American Express India",
+      "url": "https://www.americanexpress.com/en-us/careers/locations/gurgaon/"
+    },
+    {
+      "company": "Admiral Solutions",
+      "url": "https://www.admiralsolutions.in/careers"
+    },
+    {
+      "company": "Aegis Customer Support (Startek)",
+      "url": "https://www.startek.com/careers/"
+    },
+    {
+      "company": "AGS Health",
+      "url": "https://www.agshealth.com/careers/"
+    },
+    {
+      "company": "Fidelity Investments India",
+      "url": "https://india.fidelity.com/careers/"
+    },
+    {
+      "company": "Alphabet India",
+      "url": "https://careers.google.com/locations/india/"
+    },
+    {
+      "company": "Blue Yonder India",
+      "url": "https://jda.com/company/careers"
+    },
+    {
+      "company": "Cadence Design Systems India",
+      "url": "https://www.cadence.com/en_US/home/company/cadence-careers.html"
+    },
+    {
+      "company": "Cisco India",
+      "url": "https://www.cisco.com/c/en_in/about/careers.html"
+    },
+    {
+      "company": "Experian India",
+      "url": "https://www.experian.in/careers"
+    },
+    {
+      "company": "First American India",
+      "url": "https://www.firstam.in/careers"
+    },
+    {
+      "company": "nOps",
+      "url": "https://www.nops.io/careers/"
+    },
+    {
+      "company": "demtech.ai",
+      "url": "https://demtech.ai/careers"
+    },
+    {
+      "company": "InLustro",
+      "url": "https://www.inlustro.com/careers"
+    },
+    {
+      "company": "Yakshanexus Private Limited",
+      "url": "https://yakshanexus.com/careers"
+    },
+    {
+      "company": "Santa Browser",
+      "url": "https://santabrowser.com/careers"
+    },
+    {
+      "company": "Vistaar Digital Communications",
+      "url": "https://vistaar.ai/careers"
+    },
+    {
+      "company": "Fibr AI",
+      "url": "https://fibr.ai/careers"
+    },
+    {
+      "company": "genieX",
+      "url": "https://geniex.io/careers"
+    },
+    {
+      "company": "buildly",
+      "url": "https://buildly.io/careers"
+    },
+    {
+      "company": "Fluxon",
+      "url": "https://fluxon.ai/careers"
+    },
+    {
+      "company": "Ourora",
+      "url": "https://ourora.com/careers"
+    },
+    {
+      "company": "Streams",
+      "url": "https://streams.tech/careers"
+    },
+    {
+      "company": "Altimate AI",
+      "url": "https://altimate.ai/careers"
+    },
+    {
+      "company": "Lamatic.ai",
+      "url": "https://lamatic.ai/careers"
+    },
+    {
+      "company": "Tericsoft Technology",
+      "url": "https://tericsoft.com/careers"
+    },
+    {
+      "company": "Allminds",
+      "url": "https://allminds.ai/careers"
+    },
+    {
+      "company": "Refold AI",
+      "url": "https://refold.ai/careers"
+    },
+    {
+      "company": "Dcverse",
+      "url": "https://dcverse.io/careers"
+    },
+    {
+      "company": "KanthamAI Technologies",
+      "url": "https://kantham.ai/careers"
+    },
+    {
+      "company": "Synter.ai",
+      "url": "https://synter.ai/careers"
+    },
+    {
+      "company": "Pitchmatter",
+      "url": "https://pitchmatter.com/careers"
+    },
+    {
+      "company": "Bottomline Technologies",
+      "url": "https://www.bottomline.com/careers"
+    },
+    {
+      "company": "Nagarro",
+      "url": "https://www.nagarro.com/careers"
+    },
+    {
+      "company": "Envoy Global",
+      "url": "https://www.envoyglobal.com/careers"
+    },
+    {
+      "company": "Ivanti",
+      "url": "https://www.ivanti.com/company/careers"
+    },
+    {
+      "company": "AlphaSense",
+      "url": "https://www.alpha-sense.com/careers/"
+    },
+    {
+      "company": "Netskope",
+      "url": "https://www.netskope.com/company/careers"
+    },
+    {
+      "company": "bTranz",
+      "url": "https://btranz.com/careers"
+    },
+    {
+      "company": "SigNoz",
+      "url": "https://signoz.io/careers"
+    },
+    {
+      "company": "Attack Capital",
+      "url": "https://attack.capital/careers"
+    },
+    {
+      "company": "Mem0",
+      "url": "https://mem0.ai/careers"
+    },
+    {
+      "company": "Cyble",
+      "url": "https://cyble.com/careers/"
+    },
+    {
+      "company": "Model ML",
+      "url": "https://modelml.com/careers"
+    },
+    {
+      "company": "Spenmo",
+      "url": "https://www.spenmo.com/careers"
+    },
+    {
+      "company": "GNO Partners",
+      "url": "https://gnopartners.com/careers"
+    },
+    {
+      "company": "EverAI",
+      "url": "https://ever.ai/careers"
+    },
+    {
+      "company": "Lemon.io",
+      "url": "https://lemon.io/careers"
+    },
+    {
+      "company": "Coalition Technologies",
+      "url": "https://coalitiontechnologies.com/careers"
+    },
+    {
+      "company": "Anuttacon",
+      "url": "https://anuttacon.com/careers"
+    },
+    {
+      "company": "Apexver",
+      "url": "https://apexver.com/careers"
+    },
+    {
+      "company": "Credit Wellness LLC",
+      "url": "https://creditwellness.com/careers"
+    },
+    {
+      "company": "Tech Mahindra",
+      "url": "https://www.techmahindra.com/careers"
+    },
+    {
+      "company": "Larsen & Toubro Infotech (LTI)",
+      "url": "https://www.ltimindtree.com/careers/"
+    },
+    {
+      "company": "Mindtree",
+      "url": "https://www.ltimindtree.com/careers/"
+    },
+    {
+      "company": "Hexaware Technologies",
+      "url": "https://hexaware.com/careers/"
+    },
+    {
+      "company": "Persistent Systems",
+      "url": "https://careers.persistent.com/"
+    },
+    {
+      "company": "Zensar Technologies",
+      "url": "https://www.zensar.com/careers"
+    },
+    {
+      "company": "Birlasoft",
+      "url": "https://www.birlasoft.com/careers"
+    },
+    {
+      "company": "Mphasis",
+      "url": "https://www.mphasis.com/home/careers.html"
+    },
+    {
+      "company": "Paytm",
+      "url": "https://paytm.com/careers/"
+    },
+    {
+      "company": "Zomato",
+      "url": "https://www.zomato.com/careers"
+    },
+    {
+      "company": "Swiggy",
+      "url": "https://careers.swiggy.com/"
+    },
+    {
+      "company": "Ola",
+      "url": "https://ola.careers/"
+    },
+    {
+      "company": "Byju's",
+      "url": "https://byjus.com/careers-at-byjus/"
+    },
+    {
+      "company": "PhonePe",
+      "url": "https://www.phonepe.com/careers/"
+    },
+    {
+      "company": "Razorpay",
+      "url": "https://razorpay.com/jobs/"
+    },
+    {
+      "company": "Cred",
+      "url": "https://careers.cred.club/"
+    },
+    {
+      "company": "Groww",
+      "url": "https://groww.in/careers"
+    },
+    {
+      "company": "Upstox",
+      "url": "https://upstox.com/careers/"
+    },
+    {
+      "company": "Zerodha",
+      "url": "https://zerodha.com/careers"
+    },
+    {
+      "company": "PolicyBazaar",
+      "url": "https://www.policybazaar.com/careers/"
+    },
+    {
+      "company": "Nykaa",
+      "url": "https://www.nykaa.com/careers"
+    },
+    {
+      "company": "Myntra",
+      "url": "https://careers.myntra.com/"
+    },
+    {
+      "company": "BigBasket",
+      "url": "https://www.bigbasket.com/careers/"
+    },
+    {
+      "company": "Reliance Jio",
+      "url": "https://careers.jio.com/"
+    },
+    {
+      "company": "Bharti Airtel",
+      "url": "https://careers.airtel.com/"
+    },
+    {
+      "company": "Aditya Birla Group",
+      "url": "https://careers.adityabirla.com/"
+    },
+    {
+      "company": "Mahindra Group",
+      "url": "https://www.mahindra.com/careers"
+    },
+    {
+      "company": "Tata Digital",
+      "url": "https://www.tatadigital.com/careers"
+    },
+    {
+      "company": "Vedantu",
+      "url": "https://www.vedantu.com/careers"
+    },
+    {
+      "company": "Unacademy",
+      "url": "https://unacademy.com/careers"
+    }
+  ]
+}
